@@ -1,0 +1,10 @@
+/IMASatADTP/
+*.zip
+/.deps/
+/.mpl/
+/Travail_TP5/
+/ImagesM2_RSLab_to_complete.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.env
+.venv/
